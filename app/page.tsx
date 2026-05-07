@@ -60,7 +60,7 @@ export default function CampusCraftLanding() {
 
             <div className="flex flex-wrap gap-4 mt-8">
               <a
-                href="https://wa.me/919999999999"
+                href="https://wa.me/918923099111"
                 target="_blank"
                 className="px-7 py-4 rounded-2xl bg-cyan-400 text-black font-bold hover:scale-105 transition"
               >
@@ -96,11 +96,11 @@ export default function CampusCraftLanding() {
               <div className="flex items-center justify-between mb-8">
                 <div>
                   <p className="text-gray-400 text-sm">Founder</p>
-                  <h3 className="text-2xl font-bold">Divyansh</h3>
+                  <h3 className="text-2xl font-bold">Divyansh Sharma</h3>
                 </div>
 
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400 to-purple-500 flex items-center justify-center text-2xl font-black text-black">
-                  CC
+                <div className="w-16 h-16 rounded-2xl overflow-hidden">
+                  <img className="w-full h-full object-cover" src="pic.jpeg" alt="Divyansh Sharma" />
                 </div>
               </div>
 
@@ -210,7 +210,7 @@ export default function CampusCraftLanding() {
 
           <div className="flex flex-wrap justify-center gap-4 mt-10">
             <a
-              href="https://wa.me/919999999999"
+              href="https://wa.me/918923099111"
               target="_blank"
               className="px-8 py-4 rounded-2xl bg-white text-black font-bold hover:scale-105 transition"
             >
